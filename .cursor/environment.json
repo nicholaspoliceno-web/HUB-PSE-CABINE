@@ -1,0 +1,17 @@
+{
+  "name": "HUB PSE CABINE",
+  "install": "python3 -c \"import json,sys; json.load(open('links.json')); print('links.json is valid JSON')\"",
+  "terminals": [
+    {
+      "name": "static-server",
+      "command": "python3 -m http.server 8000 --bind 0.0.0.0",
+      "description": "Serves the static HUB site over HTTP on port 8000 so fetch('links.json') works. Open http://localhost:8000/."
+    }
+  ],
+  "ports": [
+    {
+      "name": "web",
+      "port": 8000
+    }
+  ]
+}
